@@ -1,3 +1,7 @@
+<div align="right">
+  🌍 <strong>Español</strong> | <a href="README_en.md">English</a>
+</div>
+
 # 🐧 Análisis de Datos y Backend: SQL & Linux Console (Chicago Taxi)
 
 ![Project](https://img.shields.io/badge/Project-Database_&_Logs-blue) ![Language](https://img.shields.io/badge/Language-SQL_/_Bash-yellow) ![Database](https://img.shields.io/badge/Database-PostgreSQL-blue) ![Tool](https://img.shields.io/badge/Tool-Linux_Terminal-black)
